@@ -38,6 +38,7 @@
 - [Fazier](https://www.fazier.com/)
 - [Uneed](https://www.uneed.best/)
 - [Microlaunch](https://microlaunch.net/)
+- [RankInPublic](https://rankinpublic.xyz/) (DR 55, free listing + keyless Agent API `/api/agent/submit` & `/llms.txt`)
 - [Peerlist](https://peerlist.io/)
 - [Indie Hackers](https://www.indiehackers.com/)
 - [Hacker News](https://news.ycombinator.com/)
